@@ -13,7 +13,7 @@ FeatBit provider requires Java 11 or above and is available on Maven Central.
 Supported dependency versions:
 
 - OpenFeature Java SDK: 1.16.0 or later, below 2.0.0.
-- FeatBit Java SDK: 1.5.0 or later, below 2.0.0.
+- FeatBit Java SDK: 1.6.0 or later, below 2.0.0.
 You can add it to your project using the following dependency.
 
 ### Installation
@@ -24,7 +24,7 @@ You can add it to your project using the following dependency.
     <dependency>
         <groupId>co.featbit</groupId>
         <artifactId>featbit-openfeature-provider-java-server</artifactId>
-        <version>2.0.0</version>
+        <version>2.0.1</version>
     </dependency>
 </dependencies>
 ```
